@@ -31,11 +31,12 @@
 
 ```bash
 # Клонируйте репозиторий
-git clone <repository-url>
+git clone https://github.com/yfcmrbyc/cv-generator.git
 cd cv-generator
 
 # Установите зависимости
 npm install
 
 # Запустите сервер разработки
+
 npm run dev
